@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 440 111" width="880" height="222" role="img" aria-labelledby="title description">
+  <title id="title">Simon Wanna · Applied AI Engineer in Stockholm</title>
+  <desc id="description">A brown-haired open-water swimmer passes Stockholm City Hall at sunset.</desc>
+  <style>
+    svg {
+      --ink: #122347;
+      --label: #435775;
+      --near: #12387d;
+      --mid: #1666de;
+      --far: #73adff;
+      --mist: #c1e0ff;
+      --sun: #ff9046;
+      --glint: #ffcf77;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --ink: #eff5ff;
+        --label: #b0c7e6;
+        --near: #2257b1;
+        --mid: #398bff;
+        --far: #265297;
+        --mist: #19335a;
+        --sun: #ff7745;
+        --glint: #ffcb73;
+      }
+    }
+    .ink { fill: var(--ink) }
+    .near { fill: var(--near) }
+    .mid { fill: var(--mid) }
+    .far { fill: var(--far) }
+    .mist { fill: var(--mist) }
+    .sun { fill: var(--sun) }
+    .glint { fill: var(--glint) }
+    .stroke { opacity: 0 }
+    .stroke:first-child { opacity: 1 }
+    @media (prefers-reduced-motion: no-preference) {
+      .shimmer { animation: glimmer 2.4s steps(4) infinite alternate }
+      .swimmer { animation: cross 34s linear -10s infinite }
+      .stroke { animation: crawl 1s step-end infinite }
+      .stroke:nth-child(2) { animation-delay: .2s }
+      .stroke:nth-child(3) { animation-delay: .4s }
+      .stroke:nth-child(4) { animation-delay: .6s }
+      .stroke:nth-child(5) { animation-delay: .8s }
+      @keyframes glimmer { to { transform: translateX(3px) } }
+      @keyframes cross {
+        from { transform: translateX(-16px) }
+        to { transform: translateX(476px) }
+      }
+      @keyframes crawl {
+        0% { opacity: 1 }
+        20%, 100% { opacity: 0 }
+      }
+    }
+  </style>
+
+  <defs>
+    <!-- Lettering on a nine-unit grid -->
+    <path id="a" fill-rule="evenodd" d="M1 3h4v1h1v5H1V8H0V6h1V5h3V4H1z M2 6v2h2V6z"/>
+    <path id="n" d="M0 3h2v1h1V3h2v1h1v5H4V5H2v4H0z"/>
+    <path id="bird" d="M0 0h2v1h1v1h1V1h1V0h2v1H5v1H4v1H3V2H2V1H0z"/>
+    <path id="windows" d="M0 0h1v2H0z M3 0h1v2H3z M6 0h1v2H6z M9 0h1v2H9z"/>
+    <path id="spire" d="M0 0h1v8h1v7h1v4h1v3H3v7h1v12h-7V29h1v-7h-1v-3h1v-4h1V8h1z"/>
+  </defs>
+
+  <g class="ink" transform="translate(9 27) scale(2.6)">
+    <path d="M1 0h5v2H2v2h3v1h1v3H5v1H0V7h4V6H1V5H0V1h1z"/>
+    <path d="M7 0h2v2H7z M7 3h2v6H7z"/>
+    <path d="M10 3h2v1h1V3h2v1h1V3h2v1h1v5h-2V5h-1.5v4h-2V5H12v4h-2z"/>
+    <path fill-rule="evenodd" d="M21 3h4v1h1v4h-1v1h-4V8h-1V4h1z M22 5v2h2V5z"/>
+    <use xlink:href="#n" x="27"/>
+    <path d="M37 0h2v6h1V4h1V3h1v1h1v2h1V0h2v8h-1v1h-2V8h-1V6h-1v2h-1v1h-2V8h-1z"/>
+    <use xlink:href="#a" x="47"/>
+    <use xlink:href="#n" x="54"/>
+    <use xlink:href="#n" x="61"/>
+    <use xlink:href="#a" x="68"/>
+  </g>
+  <text x="9" y="68" fill="var(--label)" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" textLength="207" lengthAdjust="spacingAndGlyphs">Applied AI Engineer · Stockholm</text>
+
+  <g shape-rendering="crispEdges">
+    <!-- Low sun, clouds and gulls -->
+    <path class="sun" d="M340 19h12v1h4v2h4v2h3v3h3v4h2v4h2v5h1v11h-1v5h-2v4h-2v4h-3v3h-3v2h-4v2h-4v1h-12v-1h-4v-2h-4v-2h-3v-3h-3v-4h-2v-4h-2v-5h-1V40h1v-5h2v-4h2v-4h3v-3h3v-2h4v-2h4z"/>
+    <path class="glint" d="M322 47h22v1h-22z M332 51h35v1h-35z M321 56h49v2h-49z M325 62h41v3h-41z"/>
+    <path class="mist" d="M216 48h11v-2h4v-2h10v2h5v2h13v1h-43z M236 52h13v1h-13z M369 34h17v-2h6v-2h6v2h3v2h9v1h-41z M365 38h17v1h-17z"/>
+    <g class="ink">
+      <use xlink:href="#bird" x="258" y="26"/>
+      <use xlink:href="#bird" x="269" y="20"/>
+      <use xlink:href="#bird" transform="translate(245 22) scale(.8)"/>
+    </g>
+
+    <!-- The far shore -->
+    <path class="mist" d="M159 88v-2h12v-2h6v-1h10v-2h15v-3h4v-2h8v2h4v-5h6v-3h2v3h4v2h7v-4h13v-4h16v-6h10v2h12v-1h12v6h8v-6h7v-5h4v-3h3v3h3v5h4v-2h7v4h5v-2h22v-4h9v5h9v-6h7v-3h7v6h9v-4h9v7h9v-5h10v29z"/>
+    <g class="far">
+      <use xlink:href="#spire" transform="translate(238 56) scale(.7)"/>
+      <path d="M182 88v-2h16v-2h6v-2h7v-2h3v-1h10v2h4v-4h6v-2h15v2h52v-7h5v3h5v-6h5v-2h3v2h3v4h6v-1h12v-6h15v1h11v3h5v-4h14v4h10v-2h12v-3h18v-2h7v27z"/>
+    </g>
+
+    <!-- Stadshuset and its three crowns -->
+    <path class="near" d="M248 87V69h2v-3h2v-2h37v-9h-1v-2h1v-5h1v-3h1v-2h2v-5h1v5h2v2h1v3h1v5h1v2h-1v32z"/>
+    <path class="mid" d="M249 70h40v17h-40z M289 56h6v30h-6z M291 47h4v6h-4z"/>
+    <path class="near" d="M292 49h2v4h-2z M251 85v-6h1v-1h2v1h1v6h2v-6h1v-1h2v1h1v6h2v-6h1v-1h2v1h1v6h2v-6h1v-1h2v1h1v6h2v-6h1v-1h2v1h1v6h2v-6h1v-1h2v1h1v6z"/>
+    <g class="glint">
+      <path d="M290 36h3v2h-3z M294 36h3v2h-3z M292 33h3v2h-3z M291 59h2v3h-2z"/>
+      <use xlink:href="#windows" x="252" y="73"/>
+      <use xlink:href="#windows" x="264" y="73"/>
+      <use xlink:href="#windows" x="276" y="73"/>
+    </g>
+
+    <!-- Riddarholmen and Gamla stan -->
+    <g class="mid">
+      <use xlink:href="#spire" x="342" y="34"/>
+      <path d="M319 87V76h4v-5h3v-4h5v-2h4v2h4v-3h7v4h2v2h2v5h3v-4h3v-2h4v2h2v4h5v-7h4v-3h4v3h3v4h4v-8h6v-8h2v-4h2v-6h1v6h2v4h2v8h8v8h4v-4h7v6h5v-4h4v-2h4v2h3v17z"/>
+    </g>
+    <path class="near" d="M310 87v-5h3v-2h7v-2h4v-2h8v-2h2v-2h3v2h2v8h6v-5h8v3h6v-3h7v-4h6v-2h3v2h3v-4h4v-2h4v2h2v8h2v-3h6v-4h2v-3h3v-3h2v3h4v6h4v2h6v-2h7v4h8v11z"/>
+    <g class="glint">
+      <path d="M342 58h1v3h-1z M392 60h1v2h-1z M335 76h1v2h-1z M381 72h1v2h-1z M384 72h1v2h-1z M402 70h1v2h-1z"/>
+      <use xlink:href="#windows" x="322" y="81"/>
+      <use xlink:href="#windows" x="365" y="78"/>
+      <use xlink:href="#windows" x="395" y="77"/>
+      <use xlink:href="#windows" x="413" y="79"/>
+    </g>
+    <path class="near" d="M210 87h16v-2h11v-2h3v-2h3v2h2v2h54v-2h3v-2h4v2h2v3h10v-2h114v5H210z"/>
+
+    <!-- Broken reflections -->
+    <path class="mist" d="M8 88h202v1H8z M21 93h30v1H21z M62 91h51v1H62z M109 94h76v1h-76z M170 90h74v2h-74z M206 96h47v1h-47z M233 99h48v2h-48z M293 95h112v3H293z M369 91h63v2h-63z M375 101h42v1h-42z M135 101h29v1h-29z M56 98h25v1H56z"/>
+    <path class="far" d="M50 88h32v1H50z M115 88h41v1h-41z M147 93h22v1h-22z M191 88h20v1h-20z M199 92h23v1h-23z M232 90h113v2H232z M244 94h64v2h-64z M260 99h35v1h-35z M278 102h16v1h-16z M310 93h110v2H310z M332 90h94v2h-94z M365 98h66v1h-66z M388 102h16v1h-16z"/>
+    <path class="mid" d="M220 90h11v1h-11z M250 90h48v1h-48z M263 93h14v1h-14z M281 93h19v1h-19z M287 96h8v2h-8z M319 90h39v1h-39z M369 90h48v1h-48z M380 93h25v2h-25z M391 97h12v1h-12z"/>
+    <g class="shimmer">
+      <path class="sun" d="M337 90h13v1h-13z M331 93h19v1h-19z M345 95h12v1h-12z M338 98h11v1h-11z M345 101h6v1h-6z"/>
+      <path class="glint" d="M349 91h11v1h-11z M340 95h4v1h-4z M333 97h8v1h-8z M350 99h5v1h-5z M338 104h7v1h-7z"/>
+    </g>
+  </g>
+
+  <!-- One length across the harbour. The resting pose is also the reduced-motion view. -->
+  <g transform="translate(0 99)">
+    <g class="swimmer" transform="translate(129 0)">
+      <path class="far" d="M-43 1h14v1h-14z M-34 -2h12v1h-12z M-26 0h8v1h-8z M-15 3h15v1h-15z M4 2h10v1H4z"/>
+      <path class="mid" d="M-24 0v-1h5v-1h4v1h7v1h16v1h-31V0z"/>
+      <path class="ink" d="M-13 0v-1h3v-1h3v-1h5v1h1v-1h5v3z"/>
+      <path fill="#efb17f" d="M0 -4h5v2h1v1H1v-1H0z"/>
+      <path fill="#773f28" d="M-2 -3v-2h1v-2h2v1h1v-1h2v1h1v2H2v1H1v1h-2v-1z"/>
+      <path fill="#b8794b" d="M-1 -5v-1h2v1z M2 -6h2v1H2z"/>
+      <path fill="#14294a" d="M2 -3h3v1H2z"/>
+      <g class="ink">
+        <path class="stroke" d="M-6 -2v-2h-2v-2h-2v-1h-2v2h-2v2h-2v-3h2v-2h2v-1h3v1h2v2h2v2h1v2z"/>
+        <path class="stroke" d="M-7 -2v-7h-2v2h-2v2h-2v-3h2v-2h2v-1h3v1h1v8z"/>
+        <path class="stroke" d="M-6 -3v-3h1v-2h2v-2h4v1h3v1h3v2H3v-1H0v-1h-2v2h-1v2h-1v1z"/>
+        <path class="stroke" d="M-6 -2h3v-1h5v-1h5v-1h4v1h2v2H9v-1H7v1H3v1h-9z"/>
+        <path class="stroke" d="M-5 -2H8v1h5v1H-5z"/>
+      </g>
+    </g>
+  </g>
+</svg>
